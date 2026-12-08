@@ -1,0 +1,58 @@
+{
+  "timestamp_utc": "2026-12-08T16:11:29.890131+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.14.6",
+  "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "cpu_cores": 12,
+  "ram_total_gb": 7.33,
+  "packages": {
+    "fastapi": "0.139.0",
+    "uvicorn": "0.50.0",
+    "starlette": "1.3.1",
+    "httpx": "0.28.1",
+    "msgpack": "1.2.2",
+    "orjson": "3.13.0",
+    "zstd": "compression.zstd (stdlib)",
+    "numpy": "2.5.1",
+    "scipy": "1.18.1",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0",
+    "reportlab": "5.0.1",
+    "pyyaml": "6.0.3",
+    "requests": "2.34.2",
+    "tabulate": "0.10.0",
+    "psutil": "7.2.2"
+  },
+  "repetitions": 5,
+  "warmup_runs": 1,
+  "formats": [
+    "json",
+    "json_gzip",
+    "messagepack",
+    "messagepack_gzip",
+    "json_orjson",
+    "json_zstd"
+  ],
+  "network_profiles": {
+    "FAST": {
+      "bandwidth_mbps": 1000.0,
+      "latency_ms": 1.0,
+      "description": "Gigabit LAN / local loopback \u2014 effectively unconstrained"
+    },
+    "MODERATE": {
+      "bandwidth_mbps": 100.0,
+      "latency_ms": 15.0,
+      "description": "Fast broadband / data-centre internal network"
+    },
+    "SLOW": {
+      "bandwidth_mbps": 10.0,
+      "latency_ms": 50.0,
+      "description": "Slow broadband / 4G mobile network"
+    },
+    "VERY_SLOW": {
+      "bandwidth_mbps": 1.0,
+      "latency_ms": 150.0,
+      "description": "Restricted mobile / 3G / high-latency remote connection"
+    }
+  }
+}

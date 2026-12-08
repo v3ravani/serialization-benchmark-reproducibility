@@ -1,0 +1,38 @@
+condition,metric,baseline_a,alternative_b,mean_a,mean_b,pct_change_b_vs_a,mean_diff_a_minus_b,cohens_d,shapiro_p,t_stat,t_p_value,wilcoxon_stat,wilcoxon_p_value,significant_alpha_0_05
+All 100 Datasets,Wire Payload Size (Bytes),json,json_gzip,4696.98,1622.48,-65.46,3074.5,6.7628,0.00012491,67.6283,1.118e-84,0.0,3.895e-18,True
+All 100 Datasets,Wire Payload Size (Bytes),json,messagepack,4696.98,4444.32,-5.38,252.66,11.4599,0.16254,114.5989,4.6588e-107,0.0,3.8821e-18,True
+All 100 Datasets,Wire Payload Size (Bytes),messagepack,json_gzip,4444.32,1622.48,-63.49,2821.84,6.2154,0.00012754,62.1535,3.938e-81,0.0,3.8959e-18,True
+All 100 Datasets,Serialization Time (ms),json,json_gzip,0.1451,0.3384,133.27,-0.1933,-2.3556,1.4319e-11,-23.5563,2.2597e-42,0.0,3.8966e-18,True
+All 100 Datasets,Serialization Time (ms),json,messagepack,0.1451,0.0464,-68.02,0.0987,2.8257,6.6127e-12,28.2571,3.4468e-49,77.0,3.8614e-17,True
+All 100 Datasets,Deserialization Time (ms),json,json_gzip,0.084,0.1417,68.8,-0.0578,-1.3608,1.166e-09,-13.6081,2.1123e-24,87.0,5.1744e-17,True
+All 100 Datasets,Deserialization Time (ms),json,messagepack,0.084,0.0515,-38.65,0.0325,1.4571,1.8301e-12,14.5706,2.2675e-26,22.0,7.557e-18,True
+All 100 Datasets,Serialization Time (ms),json,messagepack_gzip,0.1451,0.2523,73.93,-0.1072,-2.1053,8.0041e-13,-21.0527,2.4448e-38,2.0,4.1391e-18,True
+All 100 Datasets,Deserialization Time (ms),json,messagepack_gzip,0.084,0.113,34.59,-0.029,-0.9997,1.2031e-09,-9.9973,1.1089e-16,202.0,1.38e-15,True
+All 100 Datasets,Serialization Time (ms),json,json_orjson,0.1451,0.0155,-89.33,0.1296,4.7858,1.1279e-12,47.8583,2.955e-70,0.0,3.8963e-18,True
+All 100 Datasets,Deserialization Time (ms),json,json_orjson,0.084,0.0303,-63.96,0.0537,1.9956,2.4407e-15,19.9559,1.7954e-36,98.0,7.1326e-17,True
+All 100 Datasets,Serialization Time (ms),json,json_zstd,0.1451,0.2381,64.12,-0.093,-1.6267,1.4581e-08,-16.2668,1.0069e-29,14.0,5.9433e-18,True
+All 100 Datasets,Deserialization Time (ms),json,json_zstd,0.084,0.1228,46.31,-0.0389,-0.9671,2.8136e-11,-9.6713,5.7026e-16,167.0,5.1634e-16,True
+Network=FAST,End-to-End Latency (ms),json,json_gzip,1.2666,1.4931,17.88,-0.2265,-1.873,1.7708e-10,-18.73,2.5976e-34,1.0,4.0162e-18,True
+Network=FAST,End-to-End Latency (ms),json,messagepack,1.2666,1.1334,-10.51,0.1331,2.5217,8.8152e-11,25.2172,6.9062e-45,5.0,4.5319e-18,True
+Network=FAST,End-to-End Latency (ms),messagepack,json_gzip,1.1334,1.4931,31.73,-0.3596,-3.1199,4.0267e-12,-31.1993,5.07e-53,0.0,3.8966e-18,True
+Network=FAST,End-to-End Latency (ms),json,messagepack_gzip,1.2666,1.3804,8.99,-0.1138,-1.5031,2.9996e-11,-15.0306,2.6984e-27,18.0,6.7024e-18,True
+Network=FAST,End-to-End Latency (ms),json,json_orjson,1.2666,1.0833,-14.47,0.1833,3.8165,1.4234e-12,38.1655,5.0345e-61,0.0,3.8963e-18,True
+Network=FAST,End-to-End Latency (ms),json,json_zstd,1.2666,1.374,8.48,-0.1074,-1.1554,1.0563e-08,-11.5543,4.6358e-20,111.0,1.0401e-16,True
+Network=MODERATE,End-to-End Latency (ms),json,json_gzip,15.6048,15.6099,0.03,-0.0051,-0.0394,2.4349e-09,-0.3943,0.69418,2070.0,0.11771,False
+Network=MODERATE,End-to-End Latency (ms),json,messagepack,15.6048,15.4534,-0.97,0.1513,2.8775,5.6569e-11,28.7751,6.924e-50,2.0,4.1391e-18,True
+Network=MODERATE,End-to-End Latency (ms),messagepack,json_gzip,15.4534,15.6099,1.01,-0.1565,-1.2595,1.0246e-10,-12.5955,2.7793e-22,19.0,6.9067e-18,True
+Network=MODERATE,End-to-End Latency (ms),json,messagepack_gzip,15.6048,15.5162,-0.57,0.0885,1.0523,7.9868e-07,10.5234,7.9136e-18,415.0,4.0206e-13,True
+Network=MODERATE,End-to-End Latency (ms),json,json_orjson,15.6048,15.4215,-1.17,0.1833,3.8165,1.4234e-12,38.1655,5.0345e-61,0.0,3.8961e-18,True
+Network=MODERATE,End-to-End Latency (ms),json,json_zstd,15.6048,15.4922,-0.72,0.1125,1.0952,2.8493e-06,10.9519,9.2842e-19,387.0,1.9653e-13,True
+Network=SLOW,End-to-End Latency (ms),json,json_gzip,53.9866,51.7781,-4.09,2.2085,5.5819,0.081276,55.8185,1.2306e-76,0.0,3.8966e-18,True
+Network=SLOW,End-to-End Latency (ms),json,messagepack,53.9866,53.6533,-0.62,0.3333,6.2694,1.2701e-09,62.6937,1.7073e-81,0.0,3.8966e-18,True
+Network=SLOW,End-to-End Latency (ms),messagepack,json_gzip,53.6533,51.7781,-3.5,1.8753,4.7726,0.078632,47.7257,3.8453e-70,0.0,3.8966e-18,True
+Network=SLOW,End-to-End Latency (ms),json,messagepack_gzip,53.9866,51.8747,-3.91,2.1119,5.7035,0.00050443,57.0354,1.5509e-77,0.0,3.8966e-18,True
+Network=SLOW,End-to-End Latency (ms),json,json_orjson,53.9866,53.8033,-0.34,0.1833,3.8165,1.4234e-12,38.1655,5.0345e-61,0.0,3.8963e-18,True
+Network=SLOW,End-to-End Latency (ms),json,json_zstd,53.9866,51.6742,-4.28,2.3124,5.9936,0.0018678,59.936,1.3098e-79,0.0,3.8966e-18,True
+Network=VERY_SLOW,End-to-End Latency (ms),json,json_gzip,187.8049,163.4599,-12.96,24.3449,6.6656,0.00015292,66.6559,4.5485e-84,0.0,3.8966e-18,True
+Network=VERY_SLOW,End-to-End Latency (ms),json,messagepack,187.8049,185.6525,-1.15,2.1524,12.1976,0.20982,121.9758,1.0109e-109,0.0,3.8966e-18,True
+Network=VERY_SLOW,End-to-End Latency (ms),messagepack,json_gzip,185.6525,163.4599,-11.95,22.1925,6.0857,0.00016459,60.857,3.0111e-80,0.0,3.8966e-18,True
+Network=VERY_SLOW,End-to-End Latency (ms),json,messagepack_gzip,187.8049,165.459,-11.9,22.3459,6.1749,0.0001319,61.7486,7.4009e-81,0.0,3.8966e-18,True
+Network=VERY_SLOW,End-to-End Latency (ms),json,json_orjson,187.8049,187.6216,-0.1,0.1833,3.8165,1.4234e-12,38.1655,5.0345e-61,0.0,3.8961e-18,True
+Network=VERY_SLOW,End-to-End Latency (ms),json,json_zstd,187.8049,163.494,-12.94,24.3108,6.6287,0.00012098,66.2875,7.7809e-84,0.0,3.8966e-18,True
